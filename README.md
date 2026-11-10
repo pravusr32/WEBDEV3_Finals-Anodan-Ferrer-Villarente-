@@ -9,3 +9,5 @@ Content and Layout:
 2.)
 
 //https://www.markdownguide.org/ (To make README.md more readable)
+
+//https://colorhunt.co/palette/1a312c42847589d7b7fff4e1 (palette)
