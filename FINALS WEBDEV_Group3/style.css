@@ -1,16 +1,21 @@
-header{
-  background-color: #c2f6ff;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
   background-color: #c2f6ff;
   color: #1A312C;
+  font-family: sans-serif;
+  line-height: 1.6;
 }
 
-.carousel{
+.carousel {
   position: relative;
   width: 90%;
   max-width: 800px;
+  margin: 30px auto;
   aspect-ratio: 16 / 9;
   overflow: hidden;
   border-radius: 12px;
@@ -18,6 +23,76 @@ body {
   background: #000;
 }
 
+.track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease;
+}
+
+.track video {
+  min-width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bttn-carousel {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.bttn-carousel:hover {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+.prevbtn {
+  left: 15px;
+}
+
+.nextbtn {
+  right: 15px;
+}
+
+.dots {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.dot.active {
+  background: #fff;
+  transform: scale(1.2);
+}
+
+header {
+  padding: 15px 5%;
+}
+
+main {
+  padding: 20px 5%;
+}
 
 p{
     color: #1A312C;
