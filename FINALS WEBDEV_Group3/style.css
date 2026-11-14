@@ -15,6 +15,17 @@ body {
   font-family: sans-serif;
 }
 
+.bttn-carousel{
+  position: relative;
+  width: 90%;
+  max-width: 800px;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  background: #000;
+}
+
 p{
     color: #1A312C;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -50,7 +61,7 @@ h1 {
   font-family: sans-serif;
 }
 h2{
-    color: #1A312C;
+  color: #1A312C;
   margin-left: 20px;
 }
 h3{
