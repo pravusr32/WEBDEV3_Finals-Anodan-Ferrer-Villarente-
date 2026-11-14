@@ -7,6 +7,14 @@ body {
   color: #1A312C;
 }
 
+.carousel{
+  position: relative;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #111;
+  font-family: sans-serif;
+}
+
 p{
     color: #1A312C;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
