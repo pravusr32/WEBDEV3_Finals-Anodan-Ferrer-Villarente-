@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANIME REVIEW</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <header class="top-nav">
+    <img src="WEBLOGO.png" alt="Website Logo" width="150">
+    <nav class="nav-bar">
+      <ul>
+        <li><a href="category.html">Categories</a></li>
+        <li><a href="studios.html">Studios</a></li>
+        <li><a href="creators.html">Creators</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <aside class="side-bar">
+    <h2>Anime Episodes</h2>
+    <nav class="vertical-nav">
+      <ul>
+        <li><a href="an1.html">Demon Slayer: Kimetsu no Yaiba</a></li>
+        <li><a href="an2.html">Jujutsu Kaisen</a></li>
+        <li><a href="an3.html">Attack on Titan</a></li>
+        <li><a href="an4.html">Cowboy Bebop</a></li>
+        <li><a href="an5.html">The Ghost in the Shell</a></li>
+        <li><a href="an6.html">Frieren: Beyond Journey's End</a></li>
+        <li><a href="an7.html">Violet Evergarden</a></li>
+        <li><a href="an8.html">Fullmetal Alchemist: Brotherhood</a></li>
+        <li><a href="an9.html">Delicious in Dungeon</a></li>
+        <li><a href="an10.html">Mushi-Shi</a></li>
+        <li><a href="an11.html">Spy x Family</a></li>
+        <li><a href="an12.html">Mob Psycho 100</a></li>
+        <li><a href="an12.html">Bocchi the Rock!</a></li>
+        <li><a href="an12.html">Steins;Gate</a></li>
+        <li><a href="an12.html">Toradora</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+
+<main class="video-container" aria-label="Featured Videos">
+  <button class="slider-btn prev" onclick="slide(-1)" aria-label="Previous">&#10094;</button>
+
+  <div class="track" id="track">
+    <video src="videos/demonslayer.mp4" autoplay muted loop playsinline></video>
+    <video src="videos/jjk.mp4" autoplay muted loop playsinline></video>
+    <video src="videos/violet.mp4" autoplay muted loop playsinline></video>
+    <video src="videos/fma.mp4" autoplay muted loop playsinline></video>
+    <video src="videos/frieren.mp4" autoplay muted loop playsinline></video>
+  </div>
+
+  <button class="slider-btn next" onclick="slide(1)" aria-label="Next">&#10095;</button>
+</main>
+
+
+</body>
+</html>
