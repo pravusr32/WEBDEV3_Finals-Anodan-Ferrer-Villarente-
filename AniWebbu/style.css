@@ -246,3 +246,35 @@ header .navbar {
 .login .register-link{
 
 }
+
+
+.about-details {
+    margin: 0 60px;
+    padding: 0 20px;
+    max-width: var(--site-max-width);
+}
+
+.about-content{
+    display: flex;
+    align-items:flex-start;
+    min-height: 100vh;
+    color: var(--white-color);
+    justify-content: space-between;
+    padding-top: 150px;
+}
+
+.about-title{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 2.5rem;
+    color: var(--secondary-color);
+    -webkit-text-stroke: 0.01px var(--dark-color);
+}
+
+.about-section  {
+    min-height: 100vh;
+    background: var(--primary-color);
+}
+
+.about-section .about-content .about-title {
+    color: var(--white-color);
+}
