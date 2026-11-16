@@ -175,3 +175,74 @@ header .navbar {
     border-color: var(--tritiary-color);
     background: transparent;
 }
+
+/* Login Page */
+.login{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #04181f; /* Page background */
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.login-box{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 350px;
+    box-shadow: #252525;
+    border: 2px solid #c93917; 
+}
+
+.login .head-log{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-bottom: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.login label{
+    display: inline-block;
+    align-items: start;
+    font-size: 14px;
+    margin-bottom: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #c93917;
+    color: #fff;
+    padding: 6px;
+    border-radius: var(--border-radius-m);
+}
+
+.login input{
+    display: block;
+    margin-top: 0px;
+    padding: 4px;
+}
+
+.login .log-button{
+    display: inline-block;
+    align-items: start;
+    font-size: 14px;
+    margin-bottom: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #c93917;
+    padding: 6px;
+    border-radius: var(--border-radius-m);
+    border: 2px solid transparent;
+}
+
+.login .log-button:hover {
+    color: var(--tritiary-color);
+    border-color: var(--primary-color);
+    background: transparent;
+}
+
+.login .register-link{
+
+}
