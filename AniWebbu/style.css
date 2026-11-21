@@ -248,10 +248,11 @@ header .navbar {
 /* Register Page */
 .register {
     display: flex;
-    justify-content: center;
-    align-items: center;
+    justify-content: flex-end; 
+    align-items: stretch;
     min-height: 100vh;
-    background-color: var(--primary-color);
+    width: 100%;
+    background-color: var(--primary-color); 
     padding: 20px;
     box-sizing: border-box;
 }
@@ -259,12 +260,14 @@ header .navbar {
 .register-box {
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    width: 30%;
+    padding: 30px 8%;
+    border-left: none;
     gap: 10px;
     background-color: #fff;
     padding: 30px;
     border-radius: 8px;
-    width: 100%;
-    max-width: 350px;
     box-shadow: 0 4px 12px var(--dark-color);
     border: 2px solid var(--tritiary-color); 
 }
