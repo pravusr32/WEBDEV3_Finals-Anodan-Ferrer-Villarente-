@@ -168,7 +168,7 @@ main {
 
 @keyframes spin {
     from {translate: -100%;}
-    to {translate: 0;}
+    to {translate: 0;} 
 }
 
 /* TODO: HERO SECTION HALF CIRCLE LAYOUT */
