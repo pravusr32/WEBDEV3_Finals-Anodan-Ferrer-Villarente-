@@ -428,3 +428,24 @@ main {
 .about-section .about-content .about-title {
     color: var(--secondary-color);
 }
+
+/*Contact Page ------------------------------------------*/
+
+.contact-section{
+    font-size: large;
+    min-height: 100vh;
+    background: var(--primary-color);
+}
+.contact-content{
+    display: flex;
+    align-items: flex-start;
+    min-height: 100vh;
+    color: var(--white-color);
+    justify-content: space-between;
+    padding-top: 150px;
+}
+.contact-details{
+    margin: 0 60px;
+    padding: 0 20px;
+    max-width: var(--site-max-width);
+}
