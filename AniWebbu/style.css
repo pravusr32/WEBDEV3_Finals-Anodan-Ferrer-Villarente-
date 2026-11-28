@@ -5,6 +5,12 @@
     font-family: Arial, sans-serif;
 }
 
+body {
+    overflow-x: hidden;
+    overflow-y: auto;
+    background: var(--primary-color);
+}
+
 :root{
     /* Colors */
     --white-color: #efefef;
@@ -98,7 +104,7 @@ header .navbar {
 /* TODO: HERO SECTION BACKGROUND */
 main {
     width: 100%;
-    position: fixed;
+    /* position: fixed; */
 }
 
 .background-section {
@@ -122,6 +128,7 @@ main {
     top: 15%;
     left: 0;
     width: 100%;
+    height: 100vh;
     bottom: 0;
     background: var(--primary-color);
     z-index: 0;
@@ -150,15 +157,15 @@ main {
     justify-content: center;
     top: 15%;
     bottom: 0;
-    gap: 2em;
-    animation: spin 60s infinite linear;
-    padding-right: 2em;
+    gap: 0.5em;
+    animation: spin 40s infinite linear;
+    padding-right: 0.5em;
 }
 
 .carousel .group .card {
     flex: 0 0 5em;
     height: 100%;
-    padding: 5em;
+    /* padding: 5em; */
     background: var(--dark-color);
     font-size: var(--font-size-xxl);
     border-radius: .2rem;
@@ -168,7 +175,7 @@ main {
 
 @keyframes spin {
     from {translate: -100%;}
-    to {translate: 0;} 
+    to {translate: 0;}
 }
 
 /* TODO: HERO SECTION HALF CIRCLE LAYOUT */
@@ -202,9 +209,8 @@ main {
 /* TODO: HERO SECTION CONTENT */
 .hero-section {
     position: absolute;
-    top: 10%;
+    top: 0;
     left: 10%;
-    /* height: 90%; */
     width: 90%;
     display: flex;
     flex-direction: column;
@@ -217,27 +223,31 @@ main {
     align-items: center;
     min-height: 100vh;
     color: var(--white-color);
-    justify-content: space-between;
+    /* justify-content: space-between; */
 }
 
 .hero-section .hero-details .title {
     font-size: 2.5rem;
     color: var(--secondary-color);
-    -webkit-text-stroke: 0.01px var(--dark-color);
+    -webkit-text-stroke: 0.01px #103748;
     font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 }
 
 .hero-section .hero-details .subtitle {
     margin-top: 8px;
     max-width: 70%;
-    font-size: var(--font-size-xl);
+    font-size: var(--font-size-l);
     font-weight: var(--font-weight-semibold);
+    color: var(--secondary-color);
+    -webkit-text-stroke: 1px #103748;
 }
 
 .hero-section .hero-details .description {
     max-width: 70%;
     margin: 24px 0 40px;
     font-size: var(--font-size-m);
+    color: var(--white-color);
+    -webkit-text-stroke: .3px var(--primary-color);
 }
 
 .hero-section .hero-details .button {
@@ -254,6 +264,83 @@ main {
     color: var(--tritiary-color);
     border-color: var(--tritiary-color);
     background: transparent;
+}
+
+/* TODO: TRRENDING SECTION */
+.trending-section {
+    position: absolute;
+    left: 10%;
+    top: 15%;
+    z-index: 3;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.trending-content {
+    display: flex;
+    flex-direction: column;
+    gap: 250px;
+    /* height: fit-content; */
+}
+
+.trending-section .genre-content {
+    display: flex;
+    gap: 20px;
+    color: var(--white-color);
+}
+
+.trending-content .genre-animes {
+    position: absolute;
+    margin: 50px auto;
+    width: 80%;
+    /* border: 5px solid red; */
+    display: flex;
+    overflow-x: auto;
+}
+
+.genre-content .full-view {
+    padding: 0px 5px;
+    border: 2px solid transparent;
+    color: var(--primary-color);
+    background: var(--tritiary-color);
+    border-radius: var(--border-radius-m);
+    font-weight: var(--font-weight-medium);
+    transition: 0.3 ease;
+}
+
+.genre-content .full-view:hover {
+    color: var(--tritiary-color);
+    border-color: var(--tritiary-color);
+    background: transparent;
+}
+
+.genre-animes::-webkit-scrollbar {
+    display: none;
+}
+
+.genre-animes .anime-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.genre-animes .anime-group .anime-poster {
+    flex: 0 0 5em;
+    height: 5em;
+    padding: 3px;
+    background: var(--dark-color);
+    font-size: var(--font-size-xxl);
+    border-radius: .2rem;
+    text-align: center;
+    align-content: center;
+}
+
+.anime-poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 
 /* Login Page */
