@@ -484,6 +484,20 @@ main {
     background: transparent;
 }
 
+.popup {
+    position: fixed;
+    inset: 0;            
+    margin: auto;        
+    width: fit-content;  
+    height: fit-content;
+    padding: 15px 25px;
+    border: 1px solid #ccc;
+    border-radius: var(--border-radius-m);
+    background-color: var(--tritiary-color);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+
 /* About Us Section */
 .about-details {
     margin: 0 60px;
