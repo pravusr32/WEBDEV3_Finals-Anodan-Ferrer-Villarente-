@@ -104,41 +104,18 @@ header .navbar {
 /* TODO: HERO SECTION BACKGROUND */
 main {
     width: 100%;
-    /* position: fixed; */
 }
 
 .background-section {
-    position: relative;
+    /* position: relative; */
     min-height: 100dvh;
     overflow: hidden;
-}
-
-.background-section .invisible-margin {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 15%;
-    background: var(--primary-color);
-    z-index: 0;
-}
-
-.background-section .hero-background{
-    position: absolute;
-    top: 15%;
-    left: 0;
-    width: 100%;
-    height: 100vh;
-    bottom: 0;
-    background: var(--primary-color);
-    z-index: 0;
 }
 
 /* TODO: HERO SECTION CAROUSEL */
 .carousel {
     position: absolute;
     z-index: 1;
-    /* min-height: 100dvh; */
     width: 100%;
     height: 85%;
     top: 15%;
@@ -163,7 +140,7 @@ main {
 }
 
 .carousel .group .card {
-    flex: 0 0 5em;
+    flex: 0 0 12em;
     height: 100%;
     /* padding: 5em; */
     background: var(--dark-color);
@@ -173,6 +150,13 @@ main {
     align-content: center;
 }
 
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
 @keyframes spin {
     from {translate: -100%;}
     to {translate: 0;}
@@ -180,7 +164,7 @@ main {
 
 /* TODO: HERO SECTION HALF CIRCLE LAYOUT */
 .circle-layout {
-    position: absolute;
+    position: relative;
     top: 0;
     left: 0;
     height: 100%;
@@ -192,38 +176,39 @@ main {
 }
 
 .circle-layout .circle1 {
+    position: absolute;
+    top: 15%;
     width: 100%;
-    height: 175px;
-    border-radius: 0 0 50% 50%;
+    height: 20%;
+    border-radius: 0 0 100% 100%;
     background: var(--primary-color);
 }
 
 .circle-layout .circle2 {
+    position: absolute;
+    bottom: 0;
     width: 100%;
-    height: 100px;
-    border-radius: 50% 50% 0 0;
+    height: 20%;
+    border-radius: 100% 100% 0 0;
     background: var(--primary-color);
-    margin-top: auto;
 }
 
 /* TODO: HERO SECTION CONTENT */
 .hero-section {
     position: absolute;
-    top: 0;
+    top: 15%;
     left: 10%;
     width: 90%;
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
+    min-height: 85vh;
     z-index: 3;
 }
 
 .hero-section .hero-content {
+    position: absolute;
     display: flex;
     align-items: center;
-    min-height: 100vh;
+    min-height: 85vh;
     color: var(--white-color);
-    /* justify-content: space-between; */
 }
 
 .hero-section .hero-details .title {
@@ -266,21 +251,23 @@ main {
     background: transparent;
 }
 
-/* TODO: TRRENDING SECTION */
+/* TODO: TRENDING SECTION */
 .trending-section {
-    position: absolute;
+    position: relative;
     left: 10%;
-    top: 15%;
     z-index: 3;
     width: 100%;
+    height: 100vh;
     overflow-x: hidden;
 }
 
 .trending-content {
+    position: absolute;
+    width: 100%;
+    top: 20%;
     display: flex;
     flex-direction: column;
-    gap: 250px;
-    /* height: fit-content; */
+    gap: 275px;
 }
 
 .trending-section .genre-content {
@@ -293,12 +280,11 @@ main {
     position: absolute;
     margin: 50px auto;
     width: 80%;
-    /* border: 5px solid red; */
     display: flex;
     overflow-x: auto;
 }
 
-.genre-content .full-view {
+.full-view {
     padding: 0px 5px;
     border: 2px solid transparent;
     color: var(--primary-color);
@@ -308,7 +294,7 @@ main {
     transition: 0.3 ease;
 }
 
-.genre-content .full-view:hover {
+.full-view:hover {
     color: var(--tritiary-color);
     border-color: var(--tritiary-color);
     background: transparent;
@@ -342,6 +328,216 @@ main {
     object-fit: cover;
     display: block;
 }
+
+/* TODO: SAO ANIME PAGE SECTION */
+.saoAnimePage-content {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box {
+    position: relative;
+}
+
+.grid-container {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    grid-auto-columns: 1fr;
+    grid-auto-rows: 1fr;
+    gap: 0.001em;
+    grid-template-areas: 
+    "box-1 box-1 box-1 box-1 box-2 box-2"
+    "box-3 box-3 box-3 box-3 box-2 box-2"
+    "box-3 box-3 box-3 box-3 box-2 box-2"
+    "box-3 box-3 box-3 box-3 box-2 box-2"
+    "box-3 box-3 box-3 box-3 box-2 box-2"
+    "box-3 box-3 box-3 box-3 box-2 box-2"
+    "box-3 box-3 box-3 box-3 box-2 box-2";
+}
+
+@media(max-width: 42em) {
+    .grid-container {
+        grid-template-areas: 
+        "box-1 box-1 box-1"
+        "box-3 box-3 box-3"
+        "box-3 box-3 box-3"
+        "box-3 box-3 box-3"
+        "box-2 box-2 box-2"
+        "box-2 box-2 box-2";
+    }
+}
+
+.back-button-section {
+    margin-left: 1%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: var(--font-size-m);
+}
+
+.anime-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--white-color);
+    flex-direction: column;
+    text-align: left;
+}
+
+.anime-content .video-container {
+    position: absolute;
+    top: 2%;
+    width: 80%;
+    height: 60%;
+    border: 5px solid var(--secondary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.anime-content .video-title {
+    position: absolute;
+    top: 65%;
+    width: 80%;
+    height: 10%;
+    display: flex;
+    align-items: center;
+}
+
+.synopsis {
+    display: flex;
+    justify-content: center;
+    color: var(--white-color);
+    border: 5px solid var(--secondary-color);
+    border-radius: var(--border-radius-m);
+}
+
+.synopsis .animePagePoster {
+    position: absolute;
+    width: 60%;
+    height: 50%;
+    top: 5%;
+    border: 5px solid var(--tritiary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--white-color);
+}
+
+.synopsis .sypnosis-content {
+    position: absolute;
+    width: 90%;
+    height: 40%;
+    top: 58%;
+    /* border: 5px solid var(--secondary-color); */
+    color: var(--white-color);
+}
+
+.animePagePoster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .saoAnimePage-content {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+
+.saoAnimePage-content .back-button-section {
+    position: absolute;
+    width: 64%;
+    height: 10%;
+    left: 1%;
+    font-size: var(--font-size-m);
+    display: flex;
+    align-items: center;
+}
+
+.saoAnimePage-content .synopsis {
+    position: absolute;
+    width: 34%;
+    height: 96vh;
+    top: 2%;
+    bottom: 2%;
+    right: 1%;
+    border-radius: var(--border-radius-m);
+    border: 5px solid var(--dark-color);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 5%;
+}
+
+.synopsis .animePagePoster {
+    position: absolute;
+    top: 8%;
+    width: 60%;
+    height: 50%;
+    border: 5px solid var(--secondary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--white-color);
+}
+
+
+
+.synopsis .sypnosis-content {
+    position: absolute;
+    width: 100%;
+    height: 40%;
+    top: 62%;
+    left: 10%;
+    color: var(--white-color);
+}
+
+.saoAnimePage-content .anime-content {
+    position: absolute;
+    width: 65%;
+    height: 90vh;
+    top: 10%;
+    left: 0;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10%;
+    color: var(--white-color);
+}
+
+.anime-content .video-container {
+    position: absolute;
+    top: 10%;
+    width: 80%;
+    height: 60%;
+    border: 5px solid var(--secondary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
 
 /* Login Page */
 .login {
