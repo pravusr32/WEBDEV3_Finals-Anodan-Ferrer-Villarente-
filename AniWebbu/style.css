@@ -477,7 +477,7 @@ main {
 }
 
 /* TODO: FULLVIEWBUTTON ACTION PAGE */
-.actionFullView-setion {
+.actionFullView-section {
     position: absolute;
     top: 15%;
     width: 100%;
@@ -496,7 +496,7 @@ main {
 }
 
 .poster-containera {
-    position: absolute;
+    aspect-ratio: 2 / 3;
     width: fit-content;
     height: 90%;
     border: 5px solid var(--tritiary-color);
@@ -505,7 +505,7 @@ main {
 
 .poster-containera img {
     height: 100%;
-    width: auto;
+    width: 100%;
     object-fit: cover;
     object-position: top;
     display: block;
