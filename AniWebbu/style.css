@@ -121,7 +121,7 @@ main {
     top: 15%;
     /* border: 5px solid #ff0000; */
     display: flex;
-    overflow-x: auto;
+    overflow: hidden;
 }
 
 .carousel::-webkit-scrollbar {
@@ -130,8 +130,11 @@ main {
 
 .carousel .group {
     display: flex;
+    flex: 0 0 18em;
     align-items: center;
     justify-content: center;
+    min-width: 100%;
+    flex-shrink: 0;
     top: 15%;
     bottom: 0;
     gap: 0.5em;
@@ -140,7 +143,7 @@ main {
 }
 
 .carousel .group .card {
-    flex: 0 0 12em;
+    flex: 0 0 12.8em;
     height: 100%;
     /* padding: 5em; */
     background: var(--dark-color);
