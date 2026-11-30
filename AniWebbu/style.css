@@ -267,7 +267,7 @@ main {
     top: 20%;
     display: flex;
     flex-direction: column;
-    gap: 275px;
+    gap: 350px;
 }
 
 .trending-section .genre-content {
@@ -285,7 +285,7 @@ main {
 }
 
 .full-view {
-    padding: 0px 5px;
+    padding: 2px 8px;
     border: 2px solid transparent;
     color: var(--primary-color);
     background: var(--tritiary-color);
@@ -313,13 +313,22 @@ main {
 
 .genre-animes .anime-group .anime-poster {
     flex: 0 0 5em;
-    height: 5em;
+    height: 7.5em;
     padding: 3px;
     background: var(--dark-color);
     font-size: var(--font-size-xxl);
     border-radius: .2rem;
     text-align: center;
     align-content: center;
+}
+
+.anime-poster {
+    width: 100%;
+    aspect-ratio: 2 / 3; 
+    border-radius: 4px;
+    overflow: hidden;
+    background: var(--dark-color);
+    margin-bottom: 10px;
 }
 
 .anime-poster img {
