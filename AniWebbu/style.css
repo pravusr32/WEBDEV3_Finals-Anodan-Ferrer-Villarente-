@@ -235,7 +235,7 @@ main {
     -webkit-text-stroke: .3px var(--primary-color);
 }
 
-.hero-section .hero-details .button {
+.button {
     padding: 10px 26px;
     border: 2px solid transparent;
     color: var(--primary-color);
@@ -245,7 +245,7 @@ main {
     transition: 0.3 ease;
 }
 
-.hero-section .hero-details .button:hover {
+.button:hover {
     color: var(--tritiary-color);
     border-color: var(--tritiary-color);
     background: transparent;
@@ -338,38 +338,9 @@ main {
     align-items: center;
     justify-content: center;
 }
+
 .box {
     position: relative;
-}
-
-.grid-container {
-    position: absolute;
-    width: 100%;
-    height: 100vh;
-    display: grid;
-    grid-auto-columns: 1fr;
-    grid-auto-rows: 1fr;
-    gap: 0.001em;
-    grid-template-areas: 
-    "box-1 box-1 box-1 box-1 box-2 box-2"
-    "box-3 box-3 box-3 box-3 box-2 box-2"
-    "box-3 box-3 box-3 box-3 box-2 box-2"
-    "box-3 box-3 box-3 box-3 box-2 box-2"
-    "box-3 box-3 box-3 box-3 box-2 box-2"
-    "box-3 box-3 box-3 box-3 box-2 box-2"
-    "box-3 box-3 box-3 box-3 box-2 box-2";
-}
-
-@media(max-width: 42em) {
-    .grid-container {
-        grid-template-areas: 
-        "box-1 box-1 box-1"
-        "box-3 box-3 box-3"
-        "box-3 box-3 box-3"
-        "box-3 box-3 box-3"
-        "box-2 box-2 box-2"
-        "box-2 box-2 box-2";
-    }
 }
 
 .back-button-section {
@@ -377,7 +348,6 @@ main {
     display: flex;
     justify-content: start;
     align-items: center;
-    font-size: var(--font-size-m);
 }
 
 .anime-content {
@@ -391,9 +361,9 @@ main {
 
 .anime-content .video-container {
     position: absolute;
-    top: 2%;
+    top: 12%;
     width: 80%;
-    height: 60%;
+    height: 70%;
     border: 5px solid var(--secondary-color);
     display: flex;
     justify-content: center;
@@ -402,142 +372,248 @@ main {
 
 .anime-content .video-title {
     position: absolute;
-    top: 65%;
+    top: 2%;
     width: 80%;
     height: 10%;
     display: flex;
     align-items: center;
 }
 
-.synopsis {
-    display: flex;
-    justify-content: center;
-    color: var(--white-color);
-    border: 5px solid var(--secondary-color);
-    border-radius: var(--border-radius-m);
+.grid-container {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    grid-auto-columns: 1fr;
+    grid-auto-rows: 1fr;
+    gap: 0.001em;
+    grid-template-areas: 
+    "box-1 box-1 box-1 box-1 box-1 box-1"
+    "box-2 box-2 box-2 box-2 box-2 box-2"
+    "box-2 box-2 box-2 box-2 box-2 box-2"
+    "box-2 box-2 box-2 box-2 box-2 box-2"
+    "box-2 box-2 box-2 box-2 box-2 box-2"
+    "box-2 box-2 box-2 box-2 box-2 box-2"
+    "box-2 box-2 box-2 box-2 box-2 box-2";
 }
 
-.synopsis .animePagePoster {
+@media(max-width: 42em) {
+    .grid-container {
+        grid-template-areas: 
+        "box-1 box-1 box-1"
+        "box-3 box-3 box-3"
+        "box-3 box-3 box-3"
+        "box-3 box-3 box-3"
+        "box-2 box-2 box-2"
+        "box-2 box-2 box-2";
+    }
+    .synopsis {
+        position: absolute;
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+        justify-content: start;
+        width: 90%;
+        height: 60vh;
+        left: 5%;
+        right: 5%;
+    }
+
+    .synopsis .animePagePoster {
+        position: absolute;
+        top: 25%;
+        left: 5%;
+        height: 30vh;
+        width: 30%;
+    }
+
+    .synopsis .sypnosis-content {
+        position: absolute;
+        right: 0%;
+        top: 5%;
+        height: 80%;
+        width: 60%;
+        color: var(--tritiary-color);
+    }
+
+    .anime-content .video-container {
+        position: absolute;
+        top: 2%;
+        width: 80%;
+        height: 60%;
+        border: 5px solid var(--secondary-color);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .anime-content .video-title {
+        position: absolute;
+        top: 70%;
+        width: 80%;
+        height: 10%;
+        display: flex;
+        align-items: center;
+    }    
+}
+
+/* TODO: FULLVIEWBUTTON ACTION PAGE */
+.actionFullView-setion {
     position: absolute;
-    width: 60%;
-    height: 50%;
-    top: 5%;
-    border: 5px solid var(--tritiary-color);
+    top: 15%;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+.boxa {
+    position: relative;
+    border: 5px solid var(--secondary-color);
+    border-radius: var(--border-radius-m);
     display: flex;
     justify-content: center;
     align-items: center;
-    color: var(--white-color);
 }
 
-.synopsis .sypnosis-content {
+.poster-containera {
     position: absolute;
-    width: 90%;
-    height: 40%;
-    top: 58%;
-    /* border: 5px solid var(--secondary-color); */
-    color: var(--white-color);
+    width: 65%;
+    height: 90%;
+    border: 5px solid var(--tritiary-color);
+    border-radius: var(--border-radius-s);
 }
 
-.animePagePoster img {
+.poster-containera img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* .saoAnimePage-content {
-    position: relative;
+.layout-container {
+    position: absolute;
+    top: 10%;
     width: 100%;
     height: 100vh;
+    display: grid;
+    grid-auto-columns: 1fr;
+    grid-auto-rows: 150px;
+    gap: 1em;
+    grid-template-areas: 
+    "box-1a box-1a box-2a box-2a box-2a"
+    "box-1a box-1a box-2a box-2a box-2a"
+    "box-1a box-1a box-2a box-2a box-2a"
+    "box-3a box-3a box-4a box-4a box-4a"
+    "box-3a box-3a box-4a box-4a box-4a"
+    "box-3a box-3a box-4a box-4a box-4a"
+    "box-5a box-5a box-6a box-6a box-6a"
+    "box-5a box-5a box-6a box-6a box-6a"
+    "box-5a box-5a box-6a box-6a box-6a"
+    "box-7a box-7a box-8a box-8a box-8a"
+    "box-7a box-7a box-8a box-8a box-8a"
+    "box-7a box-7a box-8a box-8a box-8a"
+    "box-9a box-9a box-10a box-10a box-10a"
+    "box-9a box-9a box-10a box-10a box-10a"
+    "box-9a box-9a box-10a box-10a box-10a"
+    "box-11a box-11a box-12a box-12a box-12a"
+    "box-11a box-11a box-12a box-12a box-12a"
+    "box-11a box-11a box-12a box-12a box-12a"
+    "box-13a box-13a box-14a box-14a box-14a"
+    "box-13a box-13a box-14a box-14a box-14a"
+    "box-13a box-13a box-14a box-14a box-14a"
+    "box-15a box-15a box-16a box-16a box-16a"
+    "box-15a box-15a box-16a box-16a box-16a"
+    "box-15a box-15a box-16a box-16a box-16a"
+    "box-17a box-17a box-18a box-18a box-18a"
+    "box-17a box-17a box-18a box-18a box-18a"
+    "box-17a box-17a box-18a box-18a box-18a";
 }
 
-.saoAnimePage-content .back-button-section {
-    position: absolute;
-    width: 64%;
+.back-to-trendingPage {
+    width: 100%;
     height: 10%;
-    left: 1%;
-    font-size: var(--font-size-m);
     display: flex;
     align-items: center;
+    margin-left: 2%;
 }
 
-.saoAnimePage-content .synopsis {
-    position: absolute;
-    width: 34%;
-    height: 96vh;
-    top: 2%;
-    bottom: 2%;
-    right: 1%;
-    border-radius: var(--border-radius-m);
-    border: 5px solid var(--dark-color);
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-    gap: 5%;
-}
-
-.synopsis .animePagePoster {
-    position: absolute;
-    top: 8%;
-    width: 60%;
-    height: 50%;
-    border: 5px solid var(--secondary-color);
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.fullView-anime-content {
     color: var(--white-color);
 }
 
-
-
-.synopsis .sypnosis-content {
+.fullView-anime-content .fullView-anime-title {
     position: absolute;
     width: 100%;
-    height: 40%;
-    top: 62%;
-    left: 10%;
-    color: var(--white-color);
-}
-
-.saoAnimePage-content .anime-content {
-    position: absolute;
-    width: 65%;
-    height: 90vh;
-    top: 10%;
-    left: 0;
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-    gap: 10%;
-    color: var(--white-color);
-}
-
-.anime-content .video-container {
-    position: absolute;
-    top: 10%;
-    width: 80%;
-    height: 60%;
-    border: 5px solid var(--secondary-color);
+    top: 5%;
     display: flex;
     justify-content: center;
-    align-items: center;
-} */
+}
+
+.fullView-anime-content .just-status {
+    position: absolute;
+    display: flex;
+    gap: 5%;
+    width: 100%;
+    top: 20%;
+    left: 5%;
+}
+
+.fullView-anime-content .just-categories {
+    position: absolute;
+    display: flex;
+    gap: 5%;
+    width: 100%;
+    top: 30%;
+    left: 5%;
+}
+
+.fullView-anime-content .just-synopsis {
+    position: absolute;
+    width: 100%;
+    top: 40%;
+    left: 5%;
+}
+
+.fullView-anime-content .fullView-anime-desc {
+    position: absolute;
+    width: 90%;
+    top: 47%;
+    left: 5%;
+    text-align: justify;
+}
+
+.fullView-anime-content .just-rating {
+    position: absolute;
+    display: flex;
+    gap: 5%;
+    width: 100%;
+    top: 67%;
+    left: 5%;
+}
+
+.fullView-anime-content .just-watch-now-btn {
+    position: absolute;
+    width: 100%;
+    top: 85%;
+    left: 5%;
+}
+
+.just-watch-now-btn .start-watching {
+    padding: 10px 26px;
+    border: 2px solid transparent;
+    color: var(--primary-color);
+    border-radius: var(--border-radius-m);
+    background: var(--tritiary-color);
+    font-weight: var(--font-weight-medium);
+    transition: 0.3 ease;
+}
+
+.just-watch-now-btn .start-watching:hover {
+    color: var(--tritiary-color);
+    border-color: var(--tritiary-color);
+    background: transparent;
+}
 
 /* Login Page */
 .login {
