@@ -822,23 +822,53 @@ main {
     color: var(--secondary-color);
 }
 
-/*Contact Page ------------------------------------------*/
+/*Images div ------------------------------------------*/
 
-.contact-section{
-    font-size: large;
-    min-height: 100vh;
-    background: var(--primary-color);
-}
-.contact-content{
+.creators {
     display: flex;
-    align-items: flex-start;
-    min-height: 100vh;
-    color: var(--white-color);
-    justify-content: space-between;
-    padding-top: 150px;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;      /* stacks on small screens instead of overflowing */
+    margin: 30px 0;
 }
-.contact-details{
-    margin: 0 60px;
-    padding: 0 20px;
-    max-width: var(--site-max-width);
+
+.creator-card {
+    margin: 0;
+    text-align: center;
+}
+
+.about-images {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;    /* crops to fill the circle without stretching */
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto;
+}
+
+.creator-card figcaption {
+    margin-top: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+/*Disclaimer div ------------------------------------------*/
+
+.disclaimer {
+    margin-top: 40px;
+    opacity: 0.6;          /* slightly faded, like fine print */
+}
+
+.disclaimer h4 {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.disclaimer p {
+    font-size: 12px;
+    line-height: 1.5;
+    max-width: 600px;      /* keeps the lines short and tidy */
 }
