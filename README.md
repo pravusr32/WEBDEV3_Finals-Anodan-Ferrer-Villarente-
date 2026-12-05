@@ -2,7 +2,7 @@
 
 **AniWebbu** is a web development project created as the final output for **WEBDEV 232**, under the instruction of **Mr. Paluca**. 
 
-The aim of this project is to showcase foundational and intermediate front-end web development skills using **HTML**, **CSS**, and **JavaScript**. While featuring a full multi-page anime streaming and browsing interface, the core content highlights a season of the anime *"Love Unseen Beneath the Clear Night Sky"* alongside other popular titles.
+The aim of this project is to showcase foundational and intermediate front-end web development skills using **HTML** and **CSS**. While featuring a full multi-page anime streaming and browsing interface, the core content highlights clips popular anime titles.
 
 ---
 
