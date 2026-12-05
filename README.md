@@ -45,7 +45,7 @@ WEBDEV3_Finals-Anodan-Ferrer-Villarente-/
 │   ├── register.html        # Registration page
 │   ├── style.css            # Global stylesheet
 │   └── trending.html        # Trending anime page
-├── logo_buttons/            # Brand logos and custom button assets
+│   └── logo_buttons/            # Brand logos and custom button assets
 └── README.md                # Project documentation
 ```
 
