@@ -6,15 +6,14 @@ The aim of this project is to showcase foundational and intermediate front-end w
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 * **HTML5** – Semantic page structure and multimedia embedding.
 * **CSS3** – Custom styling, responsive layouts, and UI design (`style.css`).
-* **JavaScript** – Interactive elements and dynamic navigation.
 
 ---
 
-## 📄 Content & Page Layout
+##  Content & Page Layout
 
 The website is structured into the following core pages and views:
 
@@ -29,7 +28,7 @@ The website is structured into the following core pages and views:
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 WEBDEV3_Finals-Anodan-Ferrer-Villarente-/
@@ -52,7 +51,7 @@ WEBDEV3_Finals-Anodan-Ferrer-Villarente-/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 To run this project locally on your machine:
 
@@ -69,7 +68,7 @@ To run this project locally on your machine:
 
 ---
 
-## 👥 Project Team
+##  Project Team
 
 * **Anodan**
 * **Ferrer**
