@@ -4,73 +4,81 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Page</title>
-
-<link rel="stylesheet" href="style.css">
-
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-            <nav class="navbar section-content">
-                <a href="#" class="nav-logo">
-                    <h2 class="logo-text">🤖 AniWebbu</h2>
-                </a>
-                <ul class="nav-menu">
-                    <li class="nav-item">
-                        <a href="index.html" target="_self "class="nav-link">Home</a>   
-                    </li>
-                    <li class="nav-item">
-                        <a href="about.html" target="_self" class="nav-link">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="contact.html" target="_self" class="nav-link">Contact</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="trending.html" target="_self" class="nav-link">Trending</a>
-                    </li>
-                </ul>
-            </nav>
-            <hr>
+        <nav class="navbar section-content">
+            <a href="#" class="nav-logo">
+                <h2 class="logo-text">🤖 AniWebbu</h2>
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" target="_self" class="nav-link">Home</a>   
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" target="_self" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="trending.html" target="_self" class="nav-link">Trending</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" target="_self" class="nav-link">Contact</a>
+                </li>
+            </ul>
+        </nav>
+        <hr>
     </header>
 
-    <main>
+    <main class="content-page">
         <section class="contact-box">
-            <section class="info-section">
-                <h1 class="head-contact">Need Help?</h1>
-                <p>We would like to hear from you!</p>
-                <p>if you have any inquiries or just want to chat, please use the contact form.</p>
-                <a href="" target="_blank">aniwebdev@cite.edu</a>
-            </section>
-            <section class="socials-section">
-                <button class="logo-btn" type="button">
-                    <img src="logo.png" alt="" width="20" height="20">
-                    <span>Continue with Brand</span>
-                </button>
-                <button class="logo-btn" type="button">
-                    <img src="logo.png" alt="" width="20" height="20">
-                    <span>Continue with Brand</span>
-                </button>
-                <button class="logo-btn" type="button">
-                    <img src="logo.png" alt="" width="20" height="20">
-                    <span>Continue with Brand</span>
-                </button>
-            </section>
-            <section class="input-section">
-                <div class="firstname">
-                    <label for="first-tname">First Name</label>
-                    <input type="text" id="first-name" name="first-name">
+            <div class="contact-left">
+                <section class="info-section">
+                    <h1 class="head-contact">Need Help?</h1>
+                    <p>We would like to hear from you!</p>
+                    <p>If you have any inquiries or just want to chat, please use the contact form.</p>
+                </section>
+                <section class="socials-section">
+                    <a href="mailto:aniwebdev@cite.edu">aniwebdev@cite.edu</a>
+                    <div class="social-icons">
+                        <button class="fb-btn" type="button">
+                            <img src="/logo_buttons/iconmonstr-facebook-6.svg" alt="facebook" width="20" height="20">
+                        </button>
+                        <button class="ig-btn" type="button">
+                            <img src="/logo_buttons/iconmonstr-instagram-13.svg" alt="instagram" width="20" height="20">
+                        </button>
+                        <button class="linkedin-btn" type="button">
+                            <img src="/logo_buttons/iconmonstr-linkedin-2.svg" alt="linkedin" width="20" height="20">
+                        </button>
+                    </div>
+                </section>
+            </div>
+
+            <form class="input-section">
+                <div class="input-row">
+                    <div class="inputgroup">
+                        <label for="first-name">First Name</label>
+                        <input type="text" id="first-name" name="first-name" placeholder="James" required>
+                    </div>
+                    <div class="inputgroup">
+                        <label for="last-name">Last Name</label>
+                        <input type="text" id="last-name" name="last-name" placeholder="Smith" required>
+                    </div>
                 </div>
-                <div class="lastname">
-                    <label for="last-name">Last Name</label>
-                    <input type="text" id="last-name" name="last-name">
-                </div>
-                <div class="emailres">
+
+                <div class="inputgroup">
                     <label for="email">Email</label>
-                    <input type="text" id="email" name="email">
+                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
                 </div>
-                <div class="message">
+
+                <div class="inputgroup">
                     <label for="msg">Message</label>
-                    <input type="text" id="msg" name="msg">
+                    <textarea id="msg" name="msg" rows="4" placeholder="How can we help?" required></textarea>
                 </div>
-            </section>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
         </section>
     </main>
+</body>
+</html>

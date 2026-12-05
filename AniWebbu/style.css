@@ -874,3 +874,27 @@ main {
 }
 
 /*Contact Page*/
+.contact-page{
+    padding: 170px 1rem 3rem;
+    display: flex;
+    justify-content: center;
+}
+
+.contact-box{
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 3rem;
+    max-width: 950px;
+    width: 100%;
+    padding: 3rem;
+    background: var(--dark-color);
+    border: 2px solid var(--secondary-color);
+    border-radius: var(--border-radius-s);
+}
+
+.contact-left{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
