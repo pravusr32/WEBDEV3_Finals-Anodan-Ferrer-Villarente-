@@ -325,8 +325,32 @@ main {
     background: transparent;
 }
 
+
+
 .genre-animes::-webkit-scrollbar {
-    display: none;
+    height: 8px;
+}
+
+
+.genre-animes::-webkit-scrollbar-track {
+    background: var(--primary-color);
+    border-radius: 10px;
+}
+
+
+.genre-animes::-webkit-scrollbar-thumb {
+    background: var(--tritiary-color); 
+    transition: background 0.3s ease;
+}
+
+
+.genre-animes::-webkit-scrollbar-thumb:hover {
+    background: var(--white-color);
+}
+
+.genre-animes {
+    scrollbar-width: thin;
+    scrollbar-color: var(--tritiary-color) var(--dark-color);
 }
 
 .genre-animes .anime-group {
