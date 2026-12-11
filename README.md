@@ -33,7 +33,6 @@ The website is structured into the following core pages and views:
 ```text
 WEBDEV3_Finals-Anodan-Ferrer-Villarente-/
 ├── AniWebbu/
-│   ├── animePages/          # Individual anime detail templates
 │   ├── anime_pages/         # Main series pages with integrated video players
 │   ├── fullViewButton/      # Full catalog and genre view pages
 │   ├── imgs/                # Thumbnails, banners, and UI graphics
