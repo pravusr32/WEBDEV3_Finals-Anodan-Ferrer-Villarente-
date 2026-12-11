@@ -18,6 +18,7 @@ body {
     --primary-color: #04181f;
     --secondary-color: #4ea3ca;
     --tritiary-color: #c93917;
+    --gray-color: #1e2d33;
 
     /* Font Size */
     --font-size-s: 0.9rem;
@@ -504,14 +505,13 @@ main {
     align-items: center;
     justify-content: center;
     color: var(--white-color);
-    border: 5px solid red;
 }
 
 .back-button-section {
     display: flex;
     align-items: center;
-    gap: 10%;
-    margin-left: 2%;
+    gap: 7.5%;
+    margin-left: 2.5%;
     background: transparent;
 }
 
@@ -520,33 +520,80 @@ main {
     border: 0;
 }
 
-
-
-.box {
+.box{
     /* border: 5px solid blue;   */
 }
 
 .episode-section{
     position: relative;
-    margin: 10%;
+    margin: 10% 10% 4%;
+    padding: 16px;
     display: flex;
     flex-direction: column;
-    border: 5px solid red;
-    gap: 5%;
-    overflow-y: hidden;
+    gap: 14px;
+    border-radius: var(--border-radius-m);
+    border: 2px solid var(--primary-color);
+    background-color: var(--gray-color);
+    max-height: 82vh;
+}
+
+.ep-list{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 10px;
+    border-radius: var(--border-radius-s);
+    transition: background-color 0.2s ease;
+    cursor: pointer;
 }
 
 .episode-poster{
-    width: 15%;
-    /* border: 5px solid red; */
+    width: auto;
+    height: 140px;
+    flex-shrink: 0; 
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.ep-details{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.ep-details h3 {
+    margin: 0 0 6px 0;
+    font-size: 1rem;
+}
+
+.ep-details p {
+    margin: 0;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: #b0bec5;
+    overflow: hidden;
 }
 
 .video-container{
-    border: 5px solid blue;
-    border-radius: var(--border-radius-m);
+    border-radius: var(--border-radius-s);
+    background-color: var(--dark-color);
+    border: 3px solid var(--secondary-color);
     height: 100%;
     width: 80%;
     margin-left: 12%;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+}
+
+.video-container .vid-player{
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
 }
 
 .grid-container {
