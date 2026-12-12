@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AniWebbu | Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+            <nav class="navbar section-content">
+                <a href="#" class="nav-logo">
+                    <h2 class="logo-text">🤖 AniWebbu</h2>
+                </a>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" target="_self" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" target="_self" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="trending.html" target="_self" class="nav-link">Trending</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" target="_self" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+            <hr>
+    </header>
+
+    <main>
+        <div class="register">
+            <div class="register-box">
+                <h1 class="head-register">Register</h1>
+                <div class="name-content">
+                    <label for="name">Enter Your Name:</label>
+                    <input type="username" id="name" name="name">
+                </div>
+                <div class="email-content">
+                    <label for="email">Enter Your Email:</label>
+                    <input type="text" id="email" name="email">
+                </div>
+                <div class="makepass-content">
+                    <label for="email">Enter Your Password:</label>
+                    <input type="password" id="newpwd" name="newpwd">
+                </div>
+                <div class="confirmpass-content">
+                    <label for="email">Confirm Password:</label>
+                    <input type="password" id="cfmpwd" name="cfmpwd">
+                </div>
+                <div>
+                    <button type="button" class="register-button" popovertarget="successful-reg">Register Now</button>
+                </div>
+                <div id="successful-reg" class="popup" popover>
+                    <p>Successfully Registered!</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+</body>
+</html>
