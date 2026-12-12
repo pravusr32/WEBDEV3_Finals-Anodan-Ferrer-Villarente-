@@ -56,11 +56,11 @@ To run this project locally on your machine:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/pravusr32/WEBDEV3_Finals-Anodan-Ferrer-Villarente-.git
+   git clone https://github.com/pravusr32/AniWebbu-WebDev-Group-1-.git
    ```
 2. **Navigate to the project folder:**
    ```bash
-   cd WEBDEV3_Finals-Anodan-Ferrer-Villarente-/AniWebbu
+   cd AniWebbu-WebDev-Group-1-
    ```
 3. **Launch the site:**
    Open `index.html` in any modern web browser (e.g., Chrome, Firefox, Edge), or run it using the **Live Server** extension in VS Code.
